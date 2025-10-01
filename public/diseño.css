@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins" sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url("img/window.jpg") no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.caja{
+    width: 420px;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 30px 40px;
+}
+
+.caja h1 {
+    font-size: 36px;
+    text-align: center;
+
+}
+
+.caja .caja-input{
+    width: 100%;
+    height: 50px;
+    /* background: salmon; */
+    margin: 30px 0;
+
+}
+
+.caja-input input{ 
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid rgb(255, 255, 255, .2 );
+    border-radius: 40px;
+    font-size: 16px;
+    color: #ffffff;
+    padding: 20px 45px 20px 20px;
+}
+
+.caja-input input::placeholder{
+    color: #ffff;
+}
+
+.caja-input img{
+    position: absolute;
+    transform: translateY(25%);
+    font-size: 20px;
+}
+
+.caja .Recuerdame{
+    display: flex;
+    justify-content: space-between;
+    font-size: 14.5px;
+    margin: -15px 0 15px;
+
+
+}
+
+.Recuerdame label input{
+    accent-color:#ffff;
+    margin-right: 3px;
+}
+
+.Recuerdame a{
+    color: #fff;
+    text-decoration: none;   
+}
+
+.Recuerdame a:hover{
+    text-decoration: underline;
+}
+
+.caja .btn{
+    width: 100%;
+    height: 45px;
+    background: #fff;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    cursor:pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+}
+
+.caja .registro-link{
+    font-size: 14.5px;
+    text-align: center;
+    margin: 20px 0 15px;
+}
+
+.registro-link p a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.registro-link p a:hover{
+    text-decoration: underline;
+}
+
+.caja a{
+    color: #ffffff;
+}
+
